@@ -20,7 +20,7 @@ const blogPosts = [
     excerpt: 'Meet the artists turning plastic waste into powerful statements about consumer culture.',
   },
   {
-    image: '/eco-culture-360-founder.jpg',
+    image: '/founder/eco-culture-360-founder.jpg',
     dataAiHint: 'youth activist protest',
     category: 'Youth Engagement',
     title: 'A New Generation of Climate Leaders Speaks Out',
