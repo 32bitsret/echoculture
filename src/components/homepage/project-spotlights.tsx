@@ -15,7 +15,7 @@ export default function ProjectSpotlights() {
         <div className="grid lg:grid-cols-2 gap-8">
           <Card className="overflow-hidden shadow-lg flex flex-col">
             <Image
-              src="https://placehold.co/600x400.png"
+              src="/tree/tree.jpg"
               alt="People planting trees"
               data-ai-hint="tree planting community"
               width={600}
@@ -32,7 +32,7 @@ export default function ProjectSpotlights() {
           </Card>
           <Card className="overflow-hidden shadow-lg flex flex-col">
             <Image
-              src="https://placehold.co/600x400.png"
+              src="/plastic/plastic.jpg"
               alt="Volunteers cleaning a beach"
               data-ai-hint="beach cleanup volunteer"
               width={600}

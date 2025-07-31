@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section className="relative h-[85vh] min-h-[600px] w-full flex items-center justify-center text-center text-primary-foreground">
       <Image
-        src="https://placehold.co/1600x900.png"
+        src="/founder/founder.jpg"
         alt="Youth volunteers planting trees in a sunny field"
         data-ai-hint="youth climate action"
         fill

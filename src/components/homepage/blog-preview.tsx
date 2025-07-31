@@ -6,21 +6,21 @@ import Link from 'next/link';
 
 const blogPosts = [
   {
-    image: 'https://placehold.co/600x400.png',
+    image: '/tree/tree.jpg',
     dataAiHint: 'community garden',
     category: 'Eco Storytelling',
     title: 'The Garden That Rebuilt a Community',
     excerpt: 'How a small patch of land transformed into a thriving hub for connection and sustainability.',
   },
   {
-    image: 'https://placehold.co/600x400.png',
+    image: '/plastic/plastic.jpg',
     dataAiHint: 'recycled art',
     category: 'Waste Management',
     title: 'Trash to Treasure: The Art of Upcycling',
     excerpt: 'Meet the artists turning plastic waste into powerful statements about consumer culture.',
   },
   {
-    image: 'https://placehold.co/600x400.png',
+    image: '/founder/founder.jpg',
     dataAiHint: 'youth activist protest',
     category: 'Youth Engagement',
     title: 'A New Generation of Climate Leaders Speaks Out',
