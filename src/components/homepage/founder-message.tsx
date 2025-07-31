@@ -8,7 +8,7 @@ export default function FounderMessage() {
         <div className="grid md:grid-cols-3 gap-12 items-center">
           <div className="md:col-span-1 flex justify-center">
             <Image
-              src="/founder.jpg"
+              src="/founder/founder.jpg"
               alt="Founder of EcoCulture 360"
               data-ai-hint="organization founder portrait"
               width={300}
@@ -23,7 +23,7 @@ export default function FounderMessage() {
                   <p>"We started this journey with a simple belief: that young people have the power to not just participate in the climate conversation, but to lead it. Every tree planted, every piece of plastic recycled, is a testament to that belief."</p>
                 </blockquote>
                 <p className="mt-6 font-bold text-lg text-primary font-headline">
-                  - Alex Chen, Founder of EcoCulture 360
+                  - Rachel Fidelis, Founder of EcoCulture 360
                 </p>
               </CardContent>
             </Card>
