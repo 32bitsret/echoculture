@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import Image from 'next/image';
 
 const navLinks = [
   { href: '#about', label: 'About' },
@@ -21,7 +22,8 @@ export default function Header() {
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur-sm">
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="text-2xl font-bold font-headline text-primary">
-          EcoCulture Hub
+          <Image src="/eco-culture-logo-black.png" alt="EcoCulture Hub Logo" width={200} height={50} className="dark:hidden" />
+          <Image src="/eco-culture-logo-white.png" alt="EcoCulture Hub Logo" width={200} height={50} className="hidden dark:block" />
         </Link>
         <nav className="hidden md:flex items-center gap-6">
           {navLinks.map((link) => (
@@ -43,7 +45,8 @@ export default function Header() {
               <div className="p-4">
                 <div className="flex justify-between items-center mb-8">
                   <Link href="/" className="text-xl font-bold font-headline text-primary" onClick={() => setIsOpen(false)}>
-                    EcoCulture Hub
+                    <Image src="/eco-culture-logo-black.png" alt="EcoCulture Hub Logo" width={180} height={45} className="dark:hidden" />
+                    <Image src="/eco-culture-logo-white.png" alt="EcoCulture Hub Logo" width={180} height={45} className="hidden dark:block" />
                   </Link>
                   <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)}>
                     <X className="h-6 w-6" />

@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Twitter, Instagram, Linkedin } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
+import Image from 'next/image';
 
 export default function Footer() {
   return (
@@ -9,7 +10,7 @@ export default function Footer() {
       <div className="container mx-auto py-12 px-4 md:px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="md:col-span-1">
-            <h3 className="text-xl font-bold font-headline text-primary">EcoCulture Hub</h3>
+            <Image src="/eco-culture-logo.png" alt="EcoCulture Hub Logo" width={200} height={50} />
             <p className="mt-2 text-sm italic">"I am an EcoCulturer."</p>
             <div className="flex space-x-4 mt-4">
               <Link href="#" aria-label="Twitter"><Twitter className="h-6 w-6 hover:text-primary transition-colors" /></Link>
