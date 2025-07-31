@@ -8,7 +8,7 @@ export default function FounderMessage() {
         <div className="grid md:grid-cols-3 gap-12 items-center">
           <div className="md:col-span-1 flex justify-center">
             <Image
-              src="/founder/founder.jpg"
+              src="/eco-culture-360-founder.jpg"
               alt="Founder of EcoCulture 360"
               data-ai-hint="organization founder portrait"
               width={300}
