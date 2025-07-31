@@ -26,7 +26,7 @@ export default function Hero() {
           <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg">
             <Link href="#get-involved">Join the Movement <ArrowRight className="ml-2 h-5 w-5" /></Link>
           </Button>
-          <Button asChild size="lg" variant="outline" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground/10 backdrop-blur-sm">
+          <Button asChild size="lg" variant="outline" className="border-primary-foreground text-primary-foreground bg-transparent hover:bg-primary-foreground/10 backdrop-blur-sm">
             <Link href="#projects">Explore Our Projects</Link>
           </Button>
         </div>
