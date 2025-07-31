@@ -26,7 +26,7 @@ export default function ProjectSpotlights() {
               <CardTitle className="font-headline text-2xl mb-2">27 Trees for 27 Years</CardTitle>
               <p className="text-muted-foreground mb-4 flex-grow">A legacy project celebrating community milestones with a gift to the future. We've planted thousands of indigenous trees, restoring local ecosystems and creating green spaces for generations to come.</p>
               <Button asChild variant="link" className="p-0 h-auto self-start text-primary">
-                <Link href="#">Learn More <ArrowRight className="ml-2 h-4 w-4" /></Link>
+                <Link href="/blog/27-trees-for-27-years">Learn More <ArrowRight className="ml-2 h-4 w-4" /></Link>
               </Button>
             </div>
           </Card>
