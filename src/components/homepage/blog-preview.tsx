@@ -1,32 +1,10 @@
+
 import Image from 'next/image';
 import { Card, CardContent, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import Link from 'next/link';
-
-const blogPosts = [
-  {
-    image: '/tree/eco-culture-360-tree2.jpg',
-    dataAiHint: 'community garden',
-    category: 'Eco Storytelling',
-    title: 'The Garden That Rebuilt a Community',
-    excerpt: 'How a small patch of land transformed into a thriving hub for connection and sustainability.',
-  },
-  {
-    image: '/plastic/eco-culture-initiative-against-plastic.jpg',
-    dataAiHint: 'recycled art',
-    category: 'Waste Management',
-    title: 'Trash to Treasure: The Art of Upcycling',
-    excerpt: 'Meet the artists turning plastic waste into powerful statements about consumer culture.',
-  },
-  {
-    image: '/founder/eco-culture-360-founder.jpg',
-    dataAiHint: 'youth activist protest',
-    category: 'Youth Engagement',
-    title: 'A New Generation of Climate Leaders Speaks Out',
-    excerpt: 'Insights from our latest youth summit on the future of climate activism.',
-  },
-];
+import { blogPosts } from '@/lib/blog-data';
 
 export default function BlogPreview() {
   return (
@@ -37,9 +15,9 @@ export default function BlogPreview() {
           <p className="mt-2 text-lg text-muted-foreground">Articles, photo stories, and campaign updates from the front lines.</p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {blogPosts.map((post) => (
-            <Card key={post.title} className="overflow-hidden flex flex-col group shadow-lg">
-              <Link href="#" className="block overflow-hidden">
+          {blogPosts.slice(0, 3).map((post) => (
+            <Card key={post.slug} className="overflow-hidden flex flex-col group shadow-lg">
+              <Link href={`/blog/${post.slug}`} className="block overflow-hidden">
                 <Image
                   src={post.image}
                   alt={post.title}
@@ -52,19 +30,19 @@ export default function BlogPreview() {
               <CardContent className="p-6 flex-grow flex flex-col">
                 <Badge variant="outline" className="mb-2 w-fit text-primary border-primary">{post.category}</Badge>
                 <CardTitle className="font-headline text-xl mb-2 flex-grow">
-                  <Link href="#">{post.title}</Link>
+                  <Link href={`/blog/${post.slug}`}>{post.title}</Link>
                 </CardTitle>
                 <p className="text-muted-foreground text-sm mb-4">{post.excerpt}</p>
                 <Button asChild variant="link" className="p-0 h-auto self-start text-primary">
-                  <Link href="#">Read More &rarr;</Link>
+                  <Link href={`/blog/${post.slug}`}>Read More &rarr;</Link>
                 </Button>
               </CardContent>
             </Card>
           ))}
         </div>
         <div className="text-center mt-12">
-          <Button size="lg" variant="outline">
-            <Link href="#">Explore All Stories</Link>
+          <Button asChild size="lg" variant="outline">
+            <Link href="/blog">Explore All Stories</Link>
           </Button>
         </div>
       </div>
