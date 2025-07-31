@@ -22,7 +22,7 @@ export const blogPosts: BlogPost[] = [
     title: 'The Garden That Rebuilt a Community',
     excerpt: 'How a small patch of land transformed into a thriving hub for connection and sustainability.',
     date: 'October 26, 2023',
-    author: 'Jane Doe',
+    author: 'Rachel Fidelis',
     content: `
 <p class="lead">In the heart of a bustling city, a small, neglected patch of land has been reborn. Once a forgotten lot, it now stands as a vibrant testament to the power of community and the promise of a greener future. This is the story of the Harmony Community Garden, a project that did more than just grow vegetables—it rebuilt a community.</p>
 
@@ -44,7 +44,7 @@ export const blogPosts: BlogPost[] = [
     title: 'Trash to Treasure: The Art of Upcycling',
     excerpt: 'Meet the artists turning plastic waste into powerful statements about consumer culture.',
     date: 'November 15, 2023',
-    author: 'John Smith',
+    author: 'Rachel Fidelis',
     content: `
 <p class="lead">In a world grappling with the crisis of plastic pollution, a new generation of creators is fighting back with an unexpected weapon: art. Our "Trash to Treasure" initiative spotlights artists who are transforming discarded plastic into breathtaking works that challenge our perception of waste and consumption.</p>
 
