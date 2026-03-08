@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Instagram, Linkedin, Facebook, ExternalLink } from 'lucide-react';
+import { Instagram, Linkedin, Facebook } from 'lucide-react';
 import Image from 'next/image';
 
 export default function Footer() {
@@ -31,11 +31,6 @@ export default function Footer() {
                   <li><Link href="#focus" className="hover:text-primary transition-colors">Our Program Areas</Link></li>
                   <li><Link href="#projects" className="hover:text-primary transition-colors">Project Spotlights</Link></li>
                   <li><Link href="#team" className="hover:text-primary transition-colors">Our Team &amp; Volunteers</Link></li>
-                  <li>
-                    <Link href="https://drive.google.com/drive/folders/1VtCEEtD4Wvj-GDPdxBO-FhA9AunEw6Xr?usp=sharing" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors flex items-center gap-1">
-                      Media Files <ExternalLink className="h-3 w-3" />
-                    </Link>
-                  </li>
                   <li><Link href="/resources" className="hover:text-primary transition-colors">Resources</Link></li>
                 </ul>
               </div>

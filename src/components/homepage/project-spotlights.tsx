@@ -1,8 +1,5 @@
 import Image from 'next/image';
 import { Card, CardContent, CardTitle } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
-import { ExternalLink } from 'lucide-react';
-import Link from 'next/link';
 
 function PhotoGrid({ photos }: { photos: { src: string; alt: string }[] }) {
   return (
@@ -74,21 +71,11 @@ export default function ProjectSpotlights() {
                 <p className="text-muted-foreground">The Student4Climate Literacy Project is designed to cultivate a generation of climate-literate students, young ecoculturers, equipped to influence positive environmental behavior and long-term sustainability outcomes.</p>
               </div>
 
-              <div className="bg-secondary rounded-lg p-6 mb-6">
+              <div className="bg-secondary rounded-lg p-6">
                 <h4 className="font-bold text-lg mb-3">Student4Climate Literacy Project × Gopherwood Montessori Academy, Bwari (October 2025)</h4>
                 <p className="text-muted-foreground mb-3">In October 2025, EcoCulture 360 Initiative conducted a climate education engagement at Gopherwood Montessori Academy, Bwari, Abuja, as part of the ongoing Student4Climate Literacy Project. The session reached over 130 students through interactive and participatory climate learning activities.</p>
                 <p className="text-muted-foreground mb-3">Students were introduced to foundational environmental and climate concepts, including the causes and impacts of climate change, the importance of environmental conservation, responsible waste practices, and the critical role young people play in driving sustainable action. The engagement encouraged open discussions, questions, and reflections on how everyday choices affect the environment.</p>
                 <p className="text-muted-foreground">At the conclusion of the session, students collectively pledged to become climate actors, committing to apply the knowledge gained within their school environment, homes, and wider communities. This engagement demonstrates EcoCulture 360&apos;s commitment to delivering practical, school-centered climate education that empowers young people to take ownership of climate action.</p>
-              </div>
-
-              <div>
-                <p className="font-bold mb-1">LINK TO MEDIA FILES-</p>
-                <Button asChild variant="link" className="p-0 h-auto text-primary">
-                  <Link href="https://drive.google.com/drive/folders/1klBEtkWLyrju23FoO7kLVuLUzksOmRmd?usp=sharing" target="_blank" rel="noopener noreferrer">
-                    https://drive.google.com/drive/folders/1klBEtkWLyrju23FoO7kLVuLUzksOmRmd?usp=sharing
-                    <ExternalLink className="ml-2 h-4 w-4" />
-                  </Link>
-                </Button>
               </div>
             </div>
           </Card>
@@ -111,21 +98,11 @@ export default function ProjectSpotlights() {
                 { src: '/founder-trees/IMG_7177.jpg', alt: 'Community tree planting event' },
               ]} />
 
-              <div className="mb-6">
+              <div>
                 <h4 className="font-bold text-lg mb-2">Brief</h4>
                 <p className="text-muted-foreground mb-3">The Founder&apos;s Birthday Tree Planting Project is a symbolic, action-driven initiative that marks the founder&apos;s birthday through tree planting, as a commitment to environmental stewardship and climate responsibility. The project began in 2025, when the founder planted 27 trees to commemorate her 27th birthday, using the moment as an opportunity to turn personal celebration into collective climate action.</p>
                 <p className="text-muted-foreground mb-3">Designed as an annual tradition, the initiative reflects the belief that individual milestones can be leveraged to create lasting environmental impact. Each year, trees are planted to celebrate growth, not only in her age, but in responsibility to the planet, while raising awareness on the role of trees in climate mitigation, ecosystem restoration, and community well-being.</p>
                 <p className="text-muted-foreground">This project serves as both a personal commitment and a public call to action, encouraging individuals to align life milestones with meaningful contributions to environmental sustainability.</p>
-              </div>
-
-              <div>
-                <p className="font-bold mb-1">LINK TO MEDIA FILES-</p>
-                <Button asChild variant="link" className="p-0 h-auto text-primary">
-                  <Link href="https://drive.google.com/drive/folders/1aYftbrw5gPz3ZwUZj0Re16EMtxJ5kHOx?usp=sharing" target="_blank" rel="noopener noreferrer">
-                    https://drive.google.com/drive/folders/1aYftbrw5gPz3ZwUZj0Re16EMtxJ5kHOx?usp=sharing
-                    <ExternalLink className="ml-2 h-4 w-4" />
-                  </Link>
-                </Button>
               </div>
             </div>
           </Card>
@@ -143,22 +120,12 @@ export default function ProjectSpotlights() {
                 { src: '/community-trees/IMG_7314.jpg', alt: 'Tree planting initiative' },
               ]} />
 
-              <div className="mb-6">
+              <div>
                 <h4 className="font-bold text-lg mb-2">Brief</h4>
                 <p className="text-muted-foreground mb-3">Building on the organization&apos;s commitment to ecosystem restoration, EcoCulture 360 Initiative is implementing a Community Tree Planting Program with a target of planting 500 trees annually across schools, public spaces, and underserved communities in Nigeria.</p>
                 <p className="text-muted-foreground mb-3">The program is designed to address deforestation, land degradation, and declining green cover by promoting community-led tree planting and care. Beyond planting, the initiative emphasizes environmental education, local participation, and long-term tree survival through community ownership and awareness.</p>
                 <p className="text-muted-foreground mb-3">By engaging young people, community members, and local stakeholders, the program strengthens collective responsibility for environmental protection while contributing to climate resilience, improved air quality, biodiversity conservation, and healthier living environments.</p>
                 <p className="text-muted-foreground">Together, these tree planting initiatives represent EcoCulture 360&apos;s commitment to combining symbolic action with scalable impact, transforming individual inspiration into community-driven climate solutions.</p>
-              </div>
-
-              <div>
-                <p className="font-bold mb-1">LINK TO MEDIA-</p>
-                <Button asChild variant="link" className="p-0 h-auto text-primary">
-                  <Link href="https://drive.google.com/drive/folders/1rcK87T32WJuixIhxVcQYlqJptGSwfcYi?usp=sharing" target="_blank" rel="noopener noreferrer">
-                    https://drive.google.com/drive/folders/1rcK87T32WJuixIhxVcQYlqJptGSwfcYi?usp=sharing
-                    <ExternalLink className="ml-2 h-4 w-4" />
-                  </Link>
-                </Button>
               </div>
             </div>
           </Card>
@@ -181,22 +148,12 @@ export default function ProjectSpotlights() {
                 { src: '/bwari-cleanup/bwari-cleanup-6.jpg', alt: 'Bwari community clean-up' },
               ]} />
 
-              <div className="mb-6">
+              <div>
                 <h4 className="font-bold text-lg mb-2">Brief</h4>
                 <p className="text-muted-foreground mb-3">The Bwari Youth-Led Community Clean-Up marked the first community-wide, youth-driven environmental clean-up initiative in Bwari, organized to commemorate World Clean-Up Day on 20 September. The project was led by EcoCulture 360 Initiative, in partnership with the Bwari Youth Development Association and the Acheajebwa Youth Association.</p>
                 <p className="text-muted-foreground mb-3">The clean-up aimed to promote environmental cleanliness while fostering a culture of sustainability and responsible waste management within the community. By placing young people at the center of action, the initiative demonstrated the power of youth leadership in driving practical solutions to local environmental challenges.</p>
                 <p className="text-muted-foreground mb-3">A total of 23 indigenous Bwari youths were mobilized for the first edition of the clean-up exercise. Participants actively engaged in community sanitation activities while reinforcing messages around proper waste disposal, shared responsibility, and environmental stewardship.</p>
                 <p className="text-muted-foreground">This project represents a foundational step toward sustained, youth-led environmental action in Bwari and reflects EcoCulture 360&apos;s commitment to community-based solutions.</p>
-              </div>
-
-              <div>
-                <p className="font-bold mb-1">Link to Pictures-</p>
-                <Button asChild variant="link" className="p-0 h-auto text-primary">
-                  <Link href="https://drive.google.com/drive/folders/1FrwtPQ5cussZfKdTu7cLmN5p05c4npvX?usp=sharing" target="_blank" rel="noopener noreferrer">
-                    https://drive.google.com/drive/folders/1FrwtPQ5cussZfKdTu7cLmN5p05c4npvX?usp=sharing
-                    <ExternalLink className="ml-2 h-4 w-4" />
-                  </Link>
-                </Button>
               </div>
             </div>
           </Card>
@@ -213,21 +170,11 @@ export default function ProjectSpotlights() {
               <CardTitle className="font-headline text-2xl mb-1">Race Against Plastic Waste Campaign</CardTitle>
               <p className="text-sm text-muted-foreground italic mb-4">(Partnership Project)</p>
 
-              <div className="mb-6">
+              <div>
                 <h4 className="font-bold text-lg mb-2">Brief</h4>
                 <p className="text-muted-foreground mb-3">The Race Against Plastic Waste Campaign is a collaborative environmental initiative aimed at tackling plastic pollution through advocacy, education, and community-led action. EcoCulture 360 Initiative participated in the campaign in collaboration with Pathshakers Africa and other climate-focused organizations committed to promoting sustainable waste practices.</p>
                 <p className="text-muted-foreground mb-3">As part of the partnership, EcoCulture 360 Initiative supported volunteer mobilization and strengthened campaign outreach by amplifying key messages around responsible plastic use, proper waste disposal, circular economy principles, and eco-conscious living. The campaign engaged community members and young people in conversations and actions focused on reducing plastic pollution and fostering sustainable behavior change.</p>
                 <p className="text-muted-foreground">Through this collaboration, EcoCulture 360 Initiative contributed to a collective effort to raise awareness on plastic pollution while reinforcing the importance of shared responsibility and community-driven solutions in addressing environmental challenges.</p>
-              </div>
-
-              <div>
-                <p className="font-bold mb-1">LINK TO MEDIA-</p>
-                <Button asChild variant="link" className="p-0 h-auto text-primary">
-                  <Link href="https://drive.google.com/drive/folders/1qHupJ_AOmnC4wXbZdfkH6jvO9hx17c93?usp=sharing" target="_blank" rel="noopener noreferrer">
-                    https://drive.google.com/drive/folders/1qHupJ_AOmnC4wXbZdfkH6jvO9hx17c93?usp=sharing
-                    <ExternalLink className="ml-2 h-4 w-4" />
-                  </Link>
-                </Button>
               </div>
             </div>
           </Card>
@@ -241,22 +188,12 @@ export default function ProjectSpotlights() {
             <div className="p-6 md:p-8">
               <CardTitle className="font-headline text-2xl mb-4 underline">Digital Storytelling Campaign on Climate Literacy</CardTitle>
 
-              <div className="mb-6">
+              <div>
                 <h4 className="font-bold text-lg mb-2">Brief</h4>
                 <p className="text-muted-foreground mb-3">EcoCulture 360 Initiative&apos;s Digital Storytelling Campaign is a creative climate literacy initiative designed to build climate consciousness and nurture an eco-culture within Nigerian society. Through simplified, relatable, and locally grounded storytelling, the campaign translates complex climate and sustainability issues into content that resonates with everyday people.</p>
                 <p className="text-muted-foreground mb-3">To date, EcoCulture 360 has published 12 short digital storytelling pieces focused on climate literacy and sustainable living. These stories highlight environmental challenges, everyday actions, and practical solutions, using digital media to inspire awareness, reflection, and responsible behavior.</p>
                 <p className="text-muted-foreground mb-3">By centering people, culture, and lived experiences, the campaign uses storytelling as a tool to make climate conversations accessible, engaging, and actionable—especially for young people and online communities.</p>
-                <p className="text-muted-foreground mb-3">Click the link to explore and watch our digital storytelling content on climate literacy and sustainability.</p>
-              </div>
-
-              <div>
-                <p className="font-bold mb-1">LINK TO MEDIA-</p>
-                <Button asChild variant="link" className="p-0 h-auto text-primary">
-                  <Link href="https://drive.google.com/drive/folders/15HZj7-xvy74eXTGCT0IQ9jVaY4j_ceD4?usp=sharing" target="_blank" rel="noopener noreferrer">
-                    https://drive.google.com/drive/folders/15HZj7-xvy74eXTGCT0IQ9jVaY4j_ceD4?usp=sharing
-                    <ExternalLink className="ml-2 h-4 w-4" />
-                  </Link>
-                </Button>
+                <p className="text-muted-foreground">Click the link to explore and watch our digital storytelling content on climate literacy and sustainability.</p>
               </div>
             </div>
           </Card>
