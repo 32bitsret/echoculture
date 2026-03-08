@@ -17,10 +17,13 @@ export default function Hero() {
       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/40 to-transparent" />
       <div className="relative z-10 container mx-auto px-4 md:px-6">
         <h1 className="text-4xl md:text-6xl font-bold font-headline tracking-tight" style={{textShadow: '2px 2px 4px rgba(0,0,0,0.5)'}}>
-          A Full Circle for a Healthier Planet
+          For the 67.5% of Nigerians without knowledge of climate change, it is time to bridge that gap.
         </h1>
+        <p className="mt-2 max-w-3xl mx-auto text-xl md:text-2xl font-semibold" style={{textShadow: '1px 1px 2px rgba(0,0,0,0.5)'}}>
+          Welcome to EcoCulture 360 Initiative
+        </p>
         <p className="mt-4 max-w-3xl mx-auto text-lg md:text-xl" style={{textShadow: '1px 1px 2px rgba(0,0,0,0.5)'}}>
-          We are a youth-led movement closing the climate literacy gap through storytelling, education, and sustainable community action.
+          We are a youth-led, community-driven organization in Nigeria closing the climate literacy gap through climate education, climate storytelling, policy advocacy, and sustainable community action.
         </p>
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg">

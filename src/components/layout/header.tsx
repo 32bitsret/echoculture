@@ -9,10 +9,12 @@ import Image from 'next/image';
 
 const navLinks = [
   { href: '#about', label: 'About' },
-  { href: '#focus', label: 'Focus Areas' },
-  { href: '#projects', label: 'Projects' },
-  { href: '#blog', label: 'Stories' },
+  { href: '#focus', label: 'Our Program Areas' },
+  { href: '#projects', label: 'Project Spotlights' },
+  { href: '#team', label: 'Our Team & Volunteers' },
+  { href: '/resources', label: 'Resources' },
   { href: '#get-involved', label: 'Get Involved' },
+  { href: '#contact', label: 'Contact' },
 ];
 
 export default function Header() {
@@ -31,7 +33,7 @@ export default function Header() {
               {link.label}
             </Link>
           ))}
-          <Button>Donate</Button>
+          <Button asChild><Link href="#donate">Donate</Link></Button>
         </nav>
         <div className="md:hidden">
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
@@ -59,7 +61,7 @@ export default function Header() {
                       {link.label}
                     </Link>
                   ))}
-                  <Button className="w-full mt-4">Donate</Button>
+                  <Button asChild className="w-full mt-4"><Link href="#donate" onClick={() => setIsOpen(false)}>Donate</Link></Button>
                 </nav>
               </div>
             </SheetContent>
