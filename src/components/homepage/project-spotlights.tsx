@@ -1,8 +1,26 @@
 import Image from 'next/image';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { ExternalLink } from 'lucide-react';
 import Link from 'next/link';
+
+function PhotoGrid({ photos }: { photos: { src: string; alt: string }[] }) {
+  return (
+    <div className="grid grid-cols-2 md:grid-cols-3 gap-2 mb-6">
+      {photos.map((photo, i) => (
+        <div key={i} className="relative aspect-square overflow-hidden rounded-lg">
+          <Image
+            src={photo.src}
+            alt={photo.alt}
+            fill
+            className="object-cover hover:scale-105 transition-transform duration-300"
+            sizes="(max-width: 768px) 50vw, 33vw"
+          />
+        </div>
+      ))}
+    </div>
+  );
+}
 
 export default function ProjectSpotlights() {
   return (
@@ -19,6 +37,15 @@ export default function ProjectSpotlights() {
           <Card className="overflow-hidden shadow-lg mb-8">
             <div className="p-6 md:p-8">
               <CardTitle className="font-headline text-2xl mb-4 underline">Student4Climate Literacy Project</CardTitle>
+
+              <PhotoGrid photos={[
+                { src: '/student4climate/IMG_4476.jpg', alt: 'Students with Student4Climate Project banner' },
+                { src: '/student4climate/student4climate-social-1.jpg', alt: 'Climate literacy session presenter' },
+                { src: '/student4climate/IMG_4458.jpg', alt: 'Students attending climate literacy session' },
+                { src: '/student4climate/IMG_4460.jpg', alt: 'Student4Climate engagement' },
+                { src: '/student4climate/IMG_4481.jpg', alt: 'Student4Climate activity' },
+                { src: '/student4climate/IMG_4485.jpg', alt: 'Student4Climate session' },
+              ]} />
 
               <div className="mb-6">
                 <h4 className="font-bold text-lg mb-2">Objectives</h4>
@@ -51,7 +78,7 @@ export default function ProjectSpotlights() {
                 <h4 className="font-bold text-lg mb-3">Student4Climate Literacy Project × Gopherwood Montessori Academy, Bwari (October 2025)</h4>
                 <p className="text-muted-foreground mb-3">In October 2025, EcoCulture 360 Initiative conducted a climate education engagement at Gopherwood Montessori Academy, Bwari, Abuja, as part of the ongoing Student4Climate Literacy Project. The session reached over 130 students through interactive and participatory climate learning activities.</p>
                 <p className="text-muted-foreground mb-3">Students were introduced to foundational environmental and climate concepts, including the causes and impacts of climate change, the importance of environmental conservation, responsible waste practices, and the critical role young people play in driving sustainable action. The engagement encouraged open discussions, questions, and reflections on how everyday choices affect the environment.</p>
-                <p className="text-muted-foreground mb-3">At the conclusion of the session, students collectively pledged to become climate actors, committing to apply the knowledge gained within their school environment, homes, and wider communities. This engagement demonstrates EcoCulture 360&apos;s commitment to delivering practical, school-centered climate education that empowers young people to take ownership of climate action.</p>
+                <p className="text-muted-foreground">At the conclusion of the session, students collectively pledged to become climate actors, committing to apply the knowledge gained within their school environment, homes, and wider communities. This engagement demonstrates EcoCulture 360&apos;s commitment to delivering practical, school-centered climate education that empowers young people to take ownership of climate action.</p>
               </div>
 
               <div>
@@ -72,15 +99,17 @@ export default function ProjectSpotlights() {
           <h3 className="text-2xl font-bold font-headline text-primary mb-6 border-b pb-2">Tree Planting Intervention Program</h3>
 
           <Card className="overflow-hidden shadow-lg mb-8">
-            <Image
-              src="/tree/eco-culture-360-tree-founder-spotlight.jpg"
-              alt="Founder's Birthday Tree Planting"
-              width={1200}
-              height={400}
-              className="w-full h-64 object-cover"
-            />
             <div className="p-6 md:p-8">
               <CardTitle className="font-headline text-2xl mb-4 underline">Founder&apos;s Birthday Tree Planting Project</CardTitle>
+
+              <PhotoGrid photos={[
+                { src: '/founder-trees/IMG_7191.jpg', alt: 'EcoCulture member and children planting a tree' },
+                { src: '/founder-trees/IMG_7126.jpg', alt: 'Children planting trees' },
+                { src: '/founder-trees/IMG_7164.jpg', alt: 'Community members with tree saplings' },
+                { src: '/founder-trees/IMG_7110.jpg', alt: 'Tree planting activity' },
+                { src: '/founder-trees/IMG_7161.jpg', alt: 'Founder tree planting' },
+                { src: '/founder-trees/IMG_7177.jpg', alt: 'Community tree planting event' },
+              ]} />
 
               <div className="mb-6">
                 <h4 className="font-bold text-lg mb-2">Brief</h4>
@@ -102,15 +131,17 @@ export default function ProjectSpotlights() {
           </Card>
 
           <Card className="overflow-hidden shadow-lg mb-8">
-            <Image
-              src="/tree/eco-culture-360-tree1.jpg"
-              alt="Community Tree Planting"
-              width={1200}
-              height={400}
-              className="w-full h-64 object-cover"
-            />
             <div className="p-6 md:p-8">
               <CardTitle className="font-headline text-2xl mb-4">Community Tree Planting Program</CardTitle>
+
+              <PhotoGrid photos={[
+                { src: '/community-trees/IMG_7219.jpg', alt: 'Community members holding tree saplings' },
+                { src: '/community-trees/IMG_7080.jpg', alt: 'Community tree planting' },
+                { src: '/community-trees/IMG_7227.jpg', alt: 'Community tree planting activity' },
+                { src: '/community-trees/IMG_7234.jpg', alt: 'Tree planting community effort' },
+                { src: '/community-trees/IMG_7313.jpg', alt: 'Community tree planting program' },
+                { src: '/community-trees/IMG_7314.jpg', alt: 'Tree planting initiative' },
+              ]} />
 
               <div className="mb-6">
                 <h4 className="font-bold text-lg mb-2">Brief</h4>
@@ -140,6 +171,15 @@ export default function ProjectSpotlights() {
           <Card className="overflow-hidden shadow-lg mb-8">
             <div className="p-6 md:p-8">
               <CardTitle className="font-headline text-2xl mb-4">Bwari Youth-Led Community Clean-Up 2025</CardTitle>
+
+              <PhotoGrid photos={[
+                { src: '/bwari-cleanup/bwari-cleanup-4.jpg', alt: 'Bwari Youth Clean-Up group photo at ESU Sa-Bwaya Palace' },
+                { src: '/bwari-cleanup/bwari-cleanup-2.jpg', alt: 'Volunteers cleaning up waste in the community' },
+                { src: '/bwari-cleanup/bwari-cleanup-1.jpg', alt: 'Volunteer with World Clean Up Day sign' },
+                { src: '/bwari-cleanup/bwari-cleanup-3.jpg', alt: 'Community clean-up activity' },
+                { src: '/bwari-cleanup/bwari-cleanup-5.jpg', alt: 'Youth-led clean-up effort' },
+                { src: '/bwari-cleanup/bwari-cleanup-6.jpg', alt: 'Bwari community clean-up' },
+              ]} />
 
               <div className="mb-6">
                 <h4 className="font-bold text-lg mb-2">Brief</h4>
