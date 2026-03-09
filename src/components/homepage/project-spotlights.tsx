@@ -188,12 +188,22 @@ export default function ProjectSpotlights() {
             <div className="p-6 md:p-8">
               <CardTitle className="font-headline text-2xl mb-4 underline">Digital Storytelling Campaign on Climate Literacy</CardTitle>
 
-              <div>
+              <div className="mb-6">
                 <h4 className="font-bold text-lg mb-2">Brief</h4>
                 <p className="text-muted-foreground mb-3">EcoCulture 360 Initiative&apos;s Digital Storytelling Campaign is a creative climate literacy initiative designed to build climate consciousness and nurture an eco-culture within Nigerian society. Through simplified, relatable, and locally grounded storytelling, the campaign translates complex climate and sustainability issues into content that resonates with everyday people.</p>
                 <p className="text-muted-foreground mb-3">To date, EcoCulture 360 has published 12 short digital storytelling pieces focused on climate literacy and sustainable living. These stories highlight environmental challenges, everyday actions, and practical solutions, using digital media to inspire awareness, reflection, and responsible behavior.</p>
                 <p className="text-muted-foreground mb-3">By centering people, culture, and lived experiences, the campaign uses storytelling as a tool to make climate conversations accessible, engaging, and actionable—especially for young people and online communities.</p>
                 <p className="text-muted-foreground">Click the link to explore and watch our digital storytelling content on climate literacy and sustainability.</p>
+              </div>
+
+              <div className="w-full aspect-video rounded-lg overflow-hidden shadow-lg">
+                <iframe
+                  src="https://www.youtube.com/embed/KHOaycC-xQY"
+                  title="EcoCulture 360 Digital Storytelling Campaign on Climate Literacy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                  className="w-full h-full"
+                />
               </div>
             </div>
           </Card>
